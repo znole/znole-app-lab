@@ -6,7 +6,26 @@ Designing an app from an empty page takes a long time, and a picture cannot tell
 
 **[Open Znole App Lab](https://applab.znolestudio.com/)** &nbsp; [Browse the apps](https://applab.znolestudio.com/apps/) &nbsp; [Licences and prices](https://applab.znolestudio.com/pricing/)
 
-## Apps you can open right now
+## The library
+
+Every name opens the page of a running app.
+
+| Subject | Apps |
+| --- | --- |
+| **Food** | [Food delivery](https://applab.znolestudio.com/app/food/), [Coffee shop](https://applab.znolestudio.com/app/coffee/), [Cake shop](https://applab.znolestudio.com/app/bakery/), [Grocery delivery](https://applab.znolestudio.com/app/grocery/), [Recipe](https://applab.znolestudio.com/app/recipe/), [Restaurant reservation](https://applab.znolestudio.com/app/dine/), [Food ordering](https://applab.znolestudio.com/app/food-classic/) |
+| **Shopping** | [Sneaker store](https://applab.znolestudio.com/app/sneakers/), [Flower delivery](https://applab.znolestudio.com/app/flowers/), [Eyewear store](https://applab.znolestudio.com/app/eyewear/), [Skincare store](https://applab.znolestudio.com/app/skincare/), [Plant shop](https://applab.znolestudio.com/app/plants/), [Fashion shopping](https://applab.znolestudio.com/app/shop/), [Furniture shopping](https://applab.znolestudio.com/app/furni/), [Jewellery shopping](https://applab.znolestudio.com/app/jewel/), [Electronics store](https://applab.znolestudio.com/app/gadget/) |
+| **Travel** | [Campsite booking](https://applab.znolestudio.com/app/camping/), [EV charging](https://applab.znolestudio.com/app/evcharge/), [Flight booking](https://applab.znolestudio.com/app/travel/), [Hotel booking](https://applab.znolestudio.com/app/stay/), [Ride booking](https://applab.znolestudio.com/app/ride/), [Metro ticket](https://applab.znolestudio.com/app/metro/), [Used car](https://applab.znolestudio.com/app/cars/), [Courier delivery](https://applab.znolestudio.com/app/courier/) |
+| **Money** | [UPI payment](https://applab.znolestudio.com/app/upi/), [Mobile banking](https://applab.znolestudio.com/app/bank/), [Stock trading](https://applab.znolestudio.com/app/stocks/), [Bill payment](https://applab.znolestudio.com/app/bills/), [Insurance](https://applab.znolestudio.com/app/insure/) |
+| **Health** | [Fitness](https://applab.znolestudio.com/app/fit/), [Doctor appointment](https://applab.znolestudio.com/app/care/), [Online pharmacy](https://applab.znolestudio.com/app/pharma/), [Salon booking](https://applab.znolestudio.com/app/salon/), [Pet care](https://applab.znolestudio.com/app/pets/) |
+| **Fun** | [Sports court booking](https://applab.znolestudio.com/app/courts/), [Music player](https://applab.znolestudio.com/app/music/), [Movie ticket booking](https://applab.znolestudio.com/app/movies/), [Event ticket booking](https://applab.znolestudio.com/app/events/), [Video streaming](https://applab.znolestudio.com/app/video/), [News](https://applab.znolestudio.com/app/news/), [Weather](https://applab.znolestudio.com/app/weather/) |
+| **Home** | [Smart home](https://applab.znolestudio.com/app/smart/), [Real estate](https://applab.znolestudio.com/app/realty/), [Home services](https://applab.znolestudio.com/app/homefix/), [Farming](https://applab.znolestudio.com/app/farm/) |
+| **Work and study** | [Online learning](https://applab.znolestudio.com/app/course/), [Chat](https://applab.znolestudio.com/app/chat/), [Sales CRM](https://applab.znolestudio.com/app/crm/), [Job search](https://applab.znolestudio.com/app/jobs/), [HR and payroll](https://applab.znolestudio.com/app/hr/), [School parent](https://applab.znolestudio.com/app/school/) |
+
+New apps are added to [the full list](https://applab.znolestudio.com/apps/) first.
+
+## Change one in Znole IDE
+
+These also open in Znole IDE, with their files beside the phone.
 
 <table>
 <tr>
